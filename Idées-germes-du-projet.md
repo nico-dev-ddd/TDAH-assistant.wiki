@@ -2,12 +2,7 @@
 
 ## Origine
 
-Ce projet est né d’échanges entre deux amis TDAH, qui partagent régulièrement leurs difficultés au quotidien et réfléchissent ensemble à des moyens d’améliorer leur fonctionnement. L’un d’eux est informaticien passionné par les pratiques modernes de développement logiciel, notamment :
-
-- le TDD (Test Driven Development),
-- l’agilité et le travail itératif à forte valeur,
-- le Domain Driven Design (DDD), inspiré du "Livre Bleu" d’Eric Evans,
-- le souci de créer des applications bien conçues, évolutives et utiles.
+Ce projet est né d’échanges entre deux amis TDAH, qui partagent régulièrement leurs difficultés au quotidien et réfléchissent ensemble à des moyens d’améliorer leur fonctionnement au quotidien. L'une est une touche à tout pleine d'entrain avec une formation solide en communication (TIC). L’un est informaticien passionné par les pratiques modernes de développement logiciel. 
 
 ## Objectif
 
