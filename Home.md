@@ -1,1 +1,2 @@
-Welcome to the TDAH-assistant wiki!
+Sommaire :   
+Idées germes du projet 
