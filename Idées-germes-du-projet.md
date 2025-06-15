@@ -13,7 +13,7 @@ Créer une application simple, efficace, modulaire et évolutive qui aide à :
 - **gérer la fatigue** (physique et mentale),
 - **réguler les émotions** (dans les moments de détresse ou de surcharge).
 
-Ce projet ne vise pas à tout résoudre d’un coup, mais à avancer par petits pas, en priorisant les idées simples, utiles et testables.
+Ce projet ne vise pas à tout résoudre d’un coup, mais à avancer de manière incrément ale par petits pas, en priorisant les idées simples, utiles et testables.
 
 ## Premières idées explorées
 
@@ -26,12 +26,12 @@ Ce projet ne vise pas à tout résoudre d’un coup, mais à avancer par petits 
 ## Méthodologie
 
 - Avancer par itérations courtes : principe de **"No estimate"**, on cherche d’abord une seule idée utile à coder rapidement pour avoir du feedback.
-- Développement guidé par les tests (TDD).
 - Démarche inspirée du Domain Driven Design.
 - Documentation vivante dès le début via Wiki.
 
 ## Prochaines étapes
-
+- organisation d’un [event storming](https://www.ideine.fr/2024/10/23/atelier-event-storming/) pour structurer nos idées : identifier les acteurs, les événements… voir aussi https://www.eventstorming.com/
+- réalisation d’un schéma de la vision avec les grands domaines
 - Structuration des idées sous forme d’issues ou de user stories.
 - Choix d’une première fonctionnalité à prototyper.
 - Organisation d’un Kanban de suivi (ex. : GitHub Projects).
