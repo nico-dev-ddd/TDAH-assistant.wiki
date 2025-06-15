@@ -34,7 +34,7 @@ Ce projet ne vise pas à tout résoudre d’un coup, mais à avancer de manière
 - réalisation d’un schéma de la vision avec les grands domaines
 - Structuration des idées sous forme d’issues ou de user stories.
 - Choix d’une première fonctionnalité à prototyper.
-- Organisation d’un Kanban de suivi (ex. : GitHub Projects).
+- Organisation et gestion en méthodologie agile : https://mycs.centralesupelec.fr/fr/projet-agile
 - Clarification du cadre technique plus tard, quand les besoins seront mieux définis.
 
 ---
