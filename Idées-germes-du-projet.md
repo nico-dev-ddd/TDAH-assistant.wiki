@@ -21,12 +21,12 @@ Créer une application simple, efficace, modulaire et évolutive qui aide à :
 - Interface très simple, pratico-pratique, peu intrusive.
 
 ## Méthodologie
-Ce projet ne vise pas à tout résoudre d’un coup, mais à avancer de manière incrémentale par petits pas, en priorisant les idées simples, utiles et testables. La méthodologie de projet reposera principalement sur les méthodes agiles et le domain driven design. 
-- Avancer par itérations courtes : principe de **"No estimate"**, on cherche d’abord une seule idée utile à coder rapidement pour avoir du feedback.
-- Démarche inspirée du Domain Driven Design.
-- Documentation vivante dès le début via Wiki.
+Ce projet ne vise pas à tout résoudre d’un coup, mais à avancer de manière incrémentale par petits pas, en priorisant les idées simples, utiles et testables. La méthodologie de projet reposera principalement sur les méthodes agiles et le domain driven design (DDD).      
 Ressource sur les méthodes agiles : https://mycs.centralesupelec.fr/fr/projet-agile     
 Ressource sur le DDD : https://github.com/nico-dev-ddd/Bonnes-pratiques-de-d-veloppement/wiki#ressources-sur-le-ddd-
+
+- Avancer par itérations courtes : principe de **"No estimate"**, on cherche d’abord une seule idée utile à coder rapidement pour avoir du feedback.
+- Démarche inspirée du Domain Driven Design.
 
 
 ## Prochaines étapes
